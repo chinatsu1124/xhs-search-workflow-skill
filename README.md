@@ -1,3 +1,5 @@
+
+
 # xhs-search-workflow-skill
 
 小红书工作流 Skill 仓库。  
@@ -106,6 +108,8 @@ skills/xhs-search-workflow/.venv/bin/python \
   --timeout 30 --retries 2 --min-interval 4 --max-interval 7 \
   --out note_content.json
 ```
+
+`note_urls.txt` 每行填写一个笔记链接。
 
 3. 统一 CLI：搜索用户
 
